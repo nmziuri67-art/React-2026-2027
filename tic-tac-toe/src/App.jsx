@@ -1,4 +1,4 @@
-import Player from "./components/Player";
+import Player from "./components/Player.jsx";
 
 function App() {
   return (
@@ -6,6 +6,7 @@ function App() {
       <div id="game-container">
         <ol id="players">
           <Player name="player 1" symbol="O" />
+
           <Player name="player 2" symbol="X" />
         </ol>
         GAME BOARD
